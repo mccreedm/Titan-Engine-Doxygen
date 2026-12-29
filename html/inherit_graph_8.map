@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_align16.html" title=" " alt="" coords="30,5,95,32"/>
+<area shape="rect" id="Node000001" href="$class_collidable_group.html" title=" " alt="" coords="193,5,306,32"/>
+<area shape="poly" id="edge21_Node000000_Node000001" title=" " alt="" coords="110,16,195,17,191,20,111,21"/>
+<area shape="rect" id="Node000002" href="$class_collision_volume_b_sphere.html" title=" " alt="" coords="168,56,332,83"/>
+<area shape="poly" id="edge22_Node000000_Node000002" title=" " alt="" coords="110,29,200,54,196,57,109,34"/>
+<area shape="rect" id="Node000003" href="$class_collision_volume.html" title=" " alt="" coords="5,56,120,83"/>
+<area shape="poly" id="edge23_Node000003_Node000002" title=" " alt="" coords="135,67,170,69,165,70,135,72"/>
+</map>

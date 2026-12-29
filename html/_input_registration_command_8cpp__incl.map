@@ -1,0 +1,28 @@
+<map id="InputRegistrationCommand.cpp" name="InputRegistrationCommand.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="283,5,489,32"/>
+<area shape="rect" id="Node000002" href="$_input_registration_command_8h.html" title=" " alt="" coords="194,80,386,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="367,34,320,72,317,68,371,31"/>
+<area shape="rect" id="Node000011" href="$_inputable_attorney_8h.html" title=" " alt="" coords="409,80,555,107"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="403,30,456,70,451,71,402,35"/>
+<area shape="rect" id="Node000003" href="$_inputable_8h.html" title=" " alt="" coords="433,163,531,189"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="320,105,441,156,436,157,320,110"/>
+<area shape="rect" id="Node000006" href="$_key_events_8h.html" title=" " alt="" coords="199,336,296,363"/>
+<area shape="poly" id="edge12_Node000002_Node000006" title=" " alt="" coords="287,105,268,167,250,246,247,285,248,322,243,319,242,285,245,245,263,166,283,109"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="659,336,745,363"/>
+<area shape="poly" id="edge13_Node000002_Node000007" title=" " alt="" coords="375,105,491,125,618,156,678,174,730,195,772,218,799,244,807,266,799,289,779,314,752,331,750,326,775,310,794,287,802,266,794,247,768,223,728,200,676,179,616,161,489,131,376,110"/>
+<area shape="rect" id="Node000010" href="$_command_base_8h.html" title=" " alt="" coords="5,155,159,197"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="256,109,151,151,148,146,259,105"/>
+<area shape="rect" id="Node000004" href="$_single_key_event_manager_8h.html" title=" " alt="" coords="285,253,460,280"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="469,189,402,245,399,241,464,191"/>
+<area shape="poly" id="edge7_Node000003_Node000006" title=" " alt="" coords="430,181,394,189,351,200,310,219,275,247,263,264,256,283,249,322,245,319,251,281,259,261,271,244,307,215,350,195,393,184,435,179"/>
+<area shape="poly" id="edge9_Node000003_Node000007" title=" " alt="" coords="531,179,568,186,607,198,646,217,679,244,691,261,698,281,704,322,700,319,693,283,686,264,675,247,643,221,605,203,567,191,531,184"/>
+<area shape="rect" id="Node000008" href="$_registration_state_8h.html" title=" " alt="" coords="484,245,664,288"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="496,187,544,235,539,234,494,192"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="739,253,785,280"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="531,186,621,210,722,243,727,247,722,247,720,248,620,215,531,191"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="353,336,392,363"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="375,279,375,322,371,319,371,282"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="356,280,281,330,278,325,351,281"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="425,278,646,333,641,334,424,283"/>
+<area shape="poly" id="edge15_Node000011_Node000003" title=" " alt="" coords="484,105,484,149,480,146,480,109"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="UpdateRegistrationCommand.h" name="UpdateRegistrationCommand.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="64,5,269,32"/>
+<area shape="rect" id="Node000002" href="$_command_base_8h.html" title=" " alt="" coords="5,80,171,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,35,120,71,116,67,156,30"/>
+<area shape="rect" id="Node000003" href="$_updatable_8h.html" title=" " alt="" coords="195,88,298,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="180,30,226,77,221,78,179,35"/>
+<area shape="rect" id="Node000004" href="$_registration_state_8h.html" title=" " alt="" coords="90,171,235,197"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="236,114,188,162,184,158,231,117"/>
+<area shape="rect" id="Node000005" href="$_updatable_manager_8h.html" title=" " alt="" coords="260,171,401,197"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="261,113,310,160,305,160,259,118"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="311,245,350,272"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="333,196,333,231,329,228,329,200"/>
+</map>

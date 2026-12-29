@@ -1,0 +1,26 @@
+var class_titan =
+[
+    [ "Titan", "class_titan.html#aebc8a5854100c0daffcd3acbefa33f1d", null ],
+    [ "Titan", "class_titan.html#a3249d74188a8378eb8fd13f5918a2644", null ],
+    [ "~Titan", "class_titan.html#af4e0d426eb31fdb4eeb08a51211769f3", null ],
+    [ "Draw", "class_titan.html#a5b459cc0d5bf5e3b26b3641c41031035", null ],
+    [ "GameEnd", "class_titan.html#a1a5aa1f23ac9ac5634ac96368f240d81", null ],
+    [ "GameInitialize", "class_titan.html#af5ae86a71d3778d6c57c6b825d466fbc", null ],
+    [ "GetHeight", "class_titan.html#af1e4a0ac3155d08fa366c1e4c68402a1", null ],
+    [ "GetTime", "class_titan.html#ae5f42d1bf9857f44894de84e7860fd11", null ],
+    [ "GetWidth", "class_titan.html#a7f549f2cc1a84aeeeb29424a69e00418", null ],
+    [ "Initialize", "class_titan.html#a76d97e7f993035a203d2c9ef69d3ebec", null ],
+    [ "Instance", "class_titan.html#a47f29988f90dcea73003883b7d48090c", null ],
+    [ "LoadAllResources", "class_titan.html#a7c5e349010341d0eae5fc59064d0a0e9", null ],
+    [ "LoadContent", "class_titan.html#a38e58bded2ba37bcba6f03c2577bff0d", null ],
+    [ "operator=", "class_titan.html#a5e79936b9810d1c396c1fca82c22d83b", null ],
+    [ "Run", "class_titan.html#a17e80c4375c54ada69137f25760c1a0c", null ],
+    [ "setClearColor", "class_titan.html#af4974a17a322adbf9623c702bc1ff66e", null ],
+    [ "SetWidthHeight", "class_titan.html#a731ff1f51004b8e15d1f05e73bf99370", null ],
+    [ "SetWindowName", "class_titan.html#a7b54f1552b138687b84485fcd9d5ca6b", null ],
+    [ "Terminate", "class_titan.html#aa676135c41f1148aff5e546e7fbee37b", null ],
+    [ "UnLoadContent", "class_titan.html#aaa77bf561770fb499623efa2cb3d252c", null ],
+    [ "Update", "class_titan.html#a7fa07263d494d05bcf9368921776d58f", null ],
+    [ "TimeAttorney", "class_titan.html#ab5e48f6c3131af31fa2a683d3c1e9940", null ],
+    [ "ptrInstance", "class_titan.html#a225c53806cc1552ab095a042371c6e53", null ]
+];

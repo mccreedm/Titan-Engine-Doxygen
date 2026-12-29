@@ -1,0 +1,12 @@
+<map id="Drawable" name="Drawable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="97,5,314,443"/>
+<area shape="rect" id="Node000002" href="$class_draw_registration_command.html" title=" " alt="" coords="278,515,514,819"/>
+<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="314,389,352,466,364,499,358,498,347,468,313,395"/>
+<area shape="rect" id="Node000004" href="$class_draw_deregistration_command.html" title=" " alt="" coords="5,515,253,819"/>
+<area shape="poly" id="edge6_Node000004_Node000001" title=" " alt="" coords="96,435,90,467,86,498,81,497,85,466,98,430"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="276,515,264,492,253,461,254,456,269,490,281,515"/>
+<area shape="rect" id="Node000003" href="$class_command_base.html" title=" " alt="" coords="380,123,559,325"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="480,338,480,415,471,491,464,516,460,514,465,490,475,415,477,343"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="476,338,472,381,461,422,444,460,418,493,399,506,381,512,344,511,307,507,288,509,267,517,255,524,251,520,264,512,286,504,307,501,345,505,380,507,397,501,414,489,439,457,456,420,467,380,473,342"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="140,514,147,466,151,462,152,457,153,467,146,516"/>
+</map>

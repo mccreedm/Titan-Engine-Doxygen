@@ -1,0 +1,7 @@
+<map id="CollisionManager" name="CollisionManager">
+<area shape="rect" id="Node000001" title=" " alt="" coords="114,179,311,611"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,21,203,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,87,141,162,135,163,115,93"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="227,5,416,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="307,104,290,164,285,162,304,109"/>
+</map>

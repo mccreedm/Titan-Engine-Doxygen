@@ -1,0 +1,9 @@
+<map id="VisualizerPool" name="VisualizerPool">
+<area shape="rect" id="Node000001" title=" " alt="" coords="22,929,233,1185"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="34,772,222,857"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,855,130,913,125,912,127,860"/>
+<area shape="rect" id="Node000003" href="$class_collision_visualizer_command_b_sphere.html" title=" " alt="" coords="5,305,250,700"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="128,697,130,755,125,754,127,703"/>
+<area shape="rect" id="Node000004" href="$class_collision_visualizer_base_command.html" title=" " alt="" coords="6,5,249,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="128,268,130,306,125,305,128,273"/>
+</map>

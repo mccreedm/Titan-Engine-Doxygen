@@ -1,0 +1,9 @@
+<map id="SceneChangeBase" name="SceneChangeBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="136,256,336,491"/>
+<area shape="rect" id="Node000003" href="$class_scene_change_null_strategy.html" title=" " alt="" coords="5,549,223,816"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,502,169,551,164,549,183,507"/>
+<area shape="rect" id="Node000004" href="$class_scene_change_strategy.html" title=" " alt="" coords="248,539,466,827"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="288,502,303,539,298,539,286,507"/>
+<area shape="rect" id="Node000002" href="$class_command_base.html" title=" " alt="" coords="146,5,325,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,221,238,257,233,256,235,226"/>
+</map>

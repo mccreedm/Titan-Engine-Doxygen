@@ -1,0 +1,5 @@
+<map id="SceneDemo" name="SceneDemo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="16,976,224,1285"/>
+<area shape="rect" id="Node000002" href="$class_scene.html" title=" " alt="" coords="5,5,235,928"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,940,123,977,118,976,120,946"/>
+</map>

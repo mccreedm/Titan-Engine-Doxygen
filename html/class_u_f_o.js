@@ -1,0 +1,26 @@
+var class_u_f_o =
+[
+    [ "UFO", "class_u_f_o.html#a3485661289fd4c804a84f13071d1abc0", null ],
+    [ "UFO", "class_u_f_o.html#ac058527d818b749c4a6cc15916297861", null ],
+    [ "~UFO", "class_u_f_o.html#a9b9a4ffd4c06cced6e3f204e5ee92f89", null ],
+    [ "Draw", "class_u_f_o.html#abecdf156dc94f74d6e4200378985a96e", null ],
+    [ "operator=", "class_u_f_o.html#abccfe34346551cb8da81ca3ee36e0bb7", null ],
+    [ "SceneEntry", "class_u_f_o.html#abacfc3a067c6d1113eb8b00286caaa26", null ],
+    [ "SceneExit", "class_u_f_o.html#a8d331a756c9d7c2bee752f410bc7a2a9", null ],
+    [ "setPos", "class_u_f_o.html#add5a264878b3620fe06a3d90912989d5", null ],
+    [ "setRotRadius", "class_u_f_o.html#a87ab478c087e6b038ec51d2131f070cf", null ],
+    [ "setRotSpeed", "class_u_f_o.html#a65b0d00155b826594eec18d952444bf6", null ],
+    [ "setScale", "class_u_f_o.html#a80359fda86f27780e43f0b624d6d382f", null ],
+    [ "Update", "class_u_f_o.html#a22bf78dd8cb68d1f494eff727f36d6a5", null ],
+    [ "Blue", "class_u_f_o.html#adb6e61faf188b849e3bac9a007a59438", null ],
+    [ "inc", "class_u_f_o.html#a0300d9f3199ff19370bfea2e0ad29234", null ],
+    [ "LightColor", "class_u_f_o.html#ae3d9ff6b3e4927c1f2dfd8b26687ff65", null ],
+    [ "LightPos", "class_u_f_o.html#a0b2f2011b15332ebdf6975dfe957b9f9", null ],
+    [ "pGObj_UFO", "class_u_f_o.html#a482ea8fe5df451590820b1a5ad515ac0", null ],
+    [ "rotRadius", "class_u_f_o.html#a924590ac8b14db089f703feba7b924a1", null ],
+    [ "rotTmp", "class_u_f_o.html#af06785db1070d4ed235e144d1eb6b8f7", null ],
+    [ "ShipRotAng", "class_u_f_o.html#a776a87ed4ed82cf94b1981f87546bcce", null ],
+    [ "ShipTransSpeed", "class_u_f_o.html#a7f229e0d3f958401d95dd884b274a210", null ],
+    [ "UFORotTrans", "class_u_f_o.html#aecaec215d2da030caf31e8a3f636fda6", null ],
+    [ "UFOScale", "class_u_f_o.html#a670967cae80af8ee153a29277aa2901d", null ]
+];

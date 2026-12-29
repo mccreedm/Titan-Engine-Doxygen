@@ -1,0 +1,9 @@
+<map id="Alarmable.h" name="Alarmable.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="113,5,203,32"/>
+<area shape="rect" id="Node000002" href="$_alarmable_manager_8h.html" title=" " alt="" coords="5,80,146,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,35,103,72,99,68,146,31"/>
+<area shape="rect" id="Node000004" href="$_registration_state_8h.html" title=" " alt="" coords="170,80,315,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,30,219,69,213,70,172,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="52,155,99,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="77,105,78,140,73,138,74,109"/>
+</map>

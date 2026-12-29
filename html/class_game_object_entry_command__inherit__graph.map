@@ -1,0 +1,5 @@
+<map id="GameObjectEntryCommand" name="GameObjectEntryCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,256,233,560"/>
+<area shape="rect" id="Node000002" href="$class_command_base.html" title=" " alt="" coords="30,5,209,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,220,122,257,117,256,119,226"/>
+</map>

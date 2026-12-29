@@ -1,0 +1,13 @@
+<map id="CollisionTestSelfCommand" name="CollisionTestSelfCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="248,971,470,1275"/>
+<area shape="rect" id="Node000002" href="$class_collision_test_command_base.html" title=" " alt="" coords="5,627,234,877"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,887,264,971,259,972,208,892"/>
+<area shape="rect" id="Node000003" href="$class_collidable_group.html" title=" " alt="" coords="258,605,458,899"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="360,896,361,955,356,953,357,901"/>
+<area shape="rect" id="Node000004" href="$class_align16.html" title=" " alt="" coords="157,5,360,533"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="317,545,331,606,326,606,316,550"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="384,235,531,304"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="452,301,394,589,389,588,449,306"/>
+<area shape="rect" id="Node000006" href="$class_collision_dispatch_base.html" title=" " alt="" coords="483,619,698,885"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="509,883,464,958,460,955,505,887"/>
+</map>

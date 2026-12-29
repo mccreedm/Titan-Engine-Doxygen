@@ -1,0 +1,9 @@
+<map id="UpdatableAttorney.h" name="UpdatableAttorney.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="229,5,369,32"/>
+<area shape="rect" id="Node000002" href="$_updatable_manager_8cpp.html" title=" " alt="" coords="5,80,161,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="249,39,122,82,120,77,246,35"/>
+<area shape="rect" id="Node000003" href="$_update_deregistration_command_8cpp.html" title=" " alt="" coords="184,80,414,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="301,46,301,81,297,78,297,50"/>
+<area shape="rect" id="Node000004" href="$_update_registration_command_8cpp.html" title=" " alt="" coords="438,80,656,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="357,34,506,79,501,80,356,39"/>
+</map>

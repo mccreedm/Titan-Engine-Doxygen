@@ -1,0 +1,10 @@
+<map id="TestRegistry" name="TestRegistry">
+<area shape="rect" id="Node000001" title=" " alt="" coords="221,461,400,925"/>
+<area shape="rect" id="Node000002" href="$struct_unit_data.html" title=" " alt="" coords="5,5,199,389"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,386,217,464,211,464,182,392"/>
+<area shape="rect" id="Node000003" href="$struct_unit_stats.html" title=" " alt="" coords="223,37,397,357"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="311,355,313,445,308,443,309,360"/>
+<area shape="rect" id="Node000004" href="$class_unit_s_link.html" title=" " alt="" coords="421,8,624,387"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="443,384,409,469,404,467,440,389"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="624,156,643,172,650,197,648,214,640,228,636,224,643,213,645,197,639,175,624,162"/>
+</map>

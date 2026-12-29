@@ -1,0 +1,12 @@
+<map id="UpdateDeregistrationCommand" name="UpdateDeregistrationCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,257,264,561"/>
+<area shape="rect" id="Node000003" href="$class_updatable.html" title=" " alt="" coords="28,633,252,1049"/>
+<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="73,564,70,586,67,616,62,616,65,585,73,559"/>
+<area shape="rect" id="Node000002" href="$class_command_base.html" title=" " alt="" coords="128,5,307,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,225,179,258,174,257,187,220"/>
+<area shape="rect" id="Node000004" href="$class_update_registration_command.html" title=" " alt="" coords="75,1121,323,1425"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="267,219,279,257,282,308,283,398,279,644,267,1049,267,1074,265,1098,260,1122,255,1120,260,1097,262,1073,262,1049,274,644,278,398,277,308,274,258,267,225"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,633,156,585,158,581,158,576,161,585,163,634"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="122,1047,131,1097,132,1105,127,1105,126,1098,122,1052"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="176,1121,170,1069,171,1064,181,1122"/>
+</map>

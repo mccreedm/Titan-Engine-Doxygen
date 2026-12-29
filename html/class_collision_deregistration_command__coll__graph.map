@@ -1,0 +1,18 @@
+<map id="CollisionDeregistrationCommand" name="CollisionDeregistrationCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="78,665,346,969"/>
+<area shape="rect" id="Node000003" href="$class_collidable.html" title=" " alt="" coords="87,1124,319,1711"/>
+<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="162,972,142,1076,139,1107,134,1107,137,1076,162,967"/>
+<area shape="rect" id="Node000002" href="$class_command_base.html" title=" " alt="" coords="37,168,216,371"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,382,191,666,186,666,144,388"/>
+<area shape="rect" id="Node000004" href="$class_collision_registration_command.html" title=" " alt="" coords="5,1783,261,2087"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="99,388,83,482,69,583,65,808,68,1184,77,1710,91,1783,86,1783,72,1711,62,1184,60,808,64,582,78,481,99,383"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="229,1124,228,1076,226,989,226,984,233,1076,234,1125"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="133,1708,132,1735,132,1759,132,1766,126,1765,126,1759,126,1734,131,1713"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="167,1782,171,1758,177,1730,179,1725,176,1759,172,1784"/>
+<area shape="rect" id="Node000005" href="$class_collision_volume_b_sphere.html" title=" " alt="" coords="370,583,577,1052"/>
+<area shape="poly" id="edge7_Node000003_Node000005" title=" " alt="" coords="369,1050,328,1146,323,1144,371,1045"/>
+<area shape="rect" id="Node000006" href="$class_collision_volume.html" title=" " alt="" coords="304,83,512,456"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="432,468,448,583,443,583,432,473"/>
+<area shape="rect" id="Node000007" href="$class_align16.html" title=" " alt="" coords="536,5,739,533"/>
+<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="555,545,546,584,541,582,553,550"/>
+</map>

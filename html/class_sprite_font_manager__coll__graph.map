@@ -1,0 +1,16 @@
+<map id="SpriteFontManager" name="SpriteFontManager">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,905,188,1433"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="188,1115,200,1124,208,1135,215,1169,212,1193,203,1211,199,1208,207,1192,210,1169,203,1137,196,1127,189,1120"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="200,151,268,220"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="220,223,194,301,156,413,120,544,93,679,84,783,81,888,76,888,78,783,88,678,115,543,151,411,189,299,222,217"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="166,748,302,833"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="235,218,237,731,232,731,233,222"/>
+<area shape="rect" id="Node000005" href="$class_sprite_font.html" title=" " alt="" coords="302,324,472,655"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="247,217,285,299,297,323,292,324,280,301,248,222"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="177,5,292,91"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="234,103,237,151,232,151,234,108"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="218,836,197,902,192,901,220,831"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="302,657,265,735,260,732,304,652"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="368,140,527,231"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="440,228,426,308,421,307,438,233"/>
+</map>

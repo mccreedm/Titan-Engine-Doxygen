@@ -1,0 +1,7 @@
+<map id="CollidableGroup" name="CollidableGroup">
+<area shape="rect" id="Node000001" title=" " alt="" coords="106,605,306,899"/>
+<area shape="rect" id="Node000002" href="$class_align16.html" title=" " alt="" coords="5,5,208,533"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,545,178,606,173,606,163,550"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="232,235,379,304"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="301,302,242,589,237,588,297,305"/>
+</map>

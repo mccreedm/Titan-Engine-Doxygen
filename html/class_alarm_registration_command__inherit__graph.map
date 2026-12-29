@@ -1,0 +1,5 @@
+<map id="AlarmRegistrationCommand" name="AlarmRegistrationCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,256,244,656"/>
+<area shape="rect" id="Node000002" href="$class_command_base.html" title=" " alt="" coords="35,5,214,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,220,127,257,122,256,124,226"/>
+</map>

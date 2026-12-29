@@ -1,0 +1,25 @@
+var class_sprite_string =
+[
+    [ "Glyph", "class_sprite_string.html#a9a452175349ce8830d50a0ba58755c7e", null ],
+    [ "GlyphCollection", "class_sprite_string.html#a0dc0f565f009ed5124d07a316400b719", null ],
+    [ "SpriteString", "class_sprite_string.html#a6e1e3072a114354d711bf8b83d334e32", null ],
+    [ "SpriteString", "class_sprite_string.html#ab2d99c0a905b8654fdcd25949807464f", null ],
+    [ "SpriteString", "class_sprite_string.html#ac86196204633f94dda5b7d1dc7d7d887", null ],
+    [ "~SpriteString", "class_sprite_string.html#aa1b9e1035a98c50c99c0aab7d77764ab", null ],
+    [ "changeSpacing", "class_sprite_string.html#aa0781da0be79f7ba9abf6562f1f1df2b", null ],
+    [ "changeTextScale", "class_sprite_string.html#a6f8845aec0cb33c11eeb141b6ed32669", null ],
+    [ "getHeight", "class_sprite_string.html#a371587752ae34aeb71faf660b5ad3772", null ],
+    [ "getWidth", "class_sprite_string.html#a8e30c972800d8bb579051a5eafb7040f", null ],
+    [ "operator=", "class_sprite_string.html#a9673dc6d67ae74182382b957a9f9c40d", null ],
+    [ "Render", "class_sprite_string.html#a2bcc30e71415fde602900dd21beab032", null ],
+    [ "Set", "class_sprite_string.html#afa83d4b04690ae88988cf273638eba80", null ],
+    [ "Set", "class_sprite_string.html#a298a6eef833507c97313bd83d9a65188", null ],
+    [ "glyphs", "class_sprite_string.html#a249eadcd35cf4daea64a17c3f4c367d4", null ],
+    [ "height", "class_sprite_string.html#aae28acf253f81cf9e3d6ab7b18b4a082", null ],
+    [ "posX", "class_sprite_string.html#a8252d46993fc6fa670d01f18f123275e", null ],
+    [ "posY", "class_sprite_string.html#a72d3600aabe85b050780d66333627be0", null ],
+    [ "scaleX", "class_sprite_string.html#a325505f0663cb56d18de52669d629b0f", null ],
+    [ "scaleY", "class_sprite_string.html#aa4e1a79c8d26ed7c33b1a018dff3bf6b", null ],
+    [ "spacing", "class_sprite_string.html#a70fc8eb25fd0310afbf3bb615b00aff7", null ],
+    [ "width", "class_sprite_string.html#a0e45458a75e0941d392b79d451bef7a9", null ]
+];

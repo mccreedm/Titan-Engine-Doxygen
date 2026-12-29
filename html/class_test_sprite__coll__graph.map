@@ -1,0 +1,16 @@
+<map id="TestSprite" name="TestSprite">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,787,186,1005"/>
+<area shape="rect" id="Node000002" href="$class_drawable.html" title=" " alt="" coords="226,120,443,557"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="237,569,145,788,140,786,234,573"/>
+<area shape="rect" id="Node000003" href="$class_draw_registration_command.html" title=" " alt="" coords="483,744,720,1048"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="382,554,413,639,451,719,461,731,472,742,474,745,469,745,469,746,457,734,446,721,408,641,381,560"/>
+<area shape="rect" id="Node000005" href="$class_draw_deregistration_command.html" title=" " alt="" coords="210,744,458,1048"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="278,555,272,639,278,720,279,728,274,727,273,720,267,639,276,560"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="528,744,505,697,447,575,449,570,510,695,533,745"/>
+<area shape="rect" id="Node000004" href="$class_command_base.html" title=" " alt="" coords="566,237,745,440"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="666,453,668,583,665,652,657,720,652,746,648,743,652,720,659,652,663,583,663,457"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="675,452,678,522,670,593,661,629,648,662,631,694,608,722,592,735,575,741,543,740,508,737,491,739,472,746,460,754,457,749,469,742,489,734,508,731,543,735,574,736,589,730,605,718,626,691,643,660,656,627,665,592,673,522,673,457"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="332,744,333,577,336,572,337,745"/>
+<area shape="rect" id="Node000006" href="$class_titan_sprite.html" title=" " alt="" coords="18,5,173,672"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="96,669,98,770,93,770,95,674"/>
+</map>

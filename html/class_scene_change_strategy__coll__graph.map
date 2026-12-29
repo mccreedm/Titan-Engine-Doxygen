@@ -1,0 +1,37 @@
+<map id="SceneChangeStrategy" name="SceneChangeStrategy">
+<area shape="rect" id="Node000001" title=" " alt="" coords="398,1629,616,1917"/>
+<area shape="rect" id="Node000002" href="$class_scene_change_base.html" title=" " alt="" coords="288,1083,488,1317"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="417,1330,480,1630,475,1629,414,1334"/>
+<area shape="rect" id="Node000003" href="$class_command_base.html" title=" " alt="" coords="5,384,184,587"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,598,199,770,268,934,336,1083,331,1083,263,936,194,772,133,604"/>
+<area shape="rect" id="Node000004" href="$class_scene.html" title=" " alt="" coords="773,843,1003,1557"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="775,1372,614,1617,610,1614,771,1375"/>
+<area shape="rect" id="Node000005" href="$class_camera_manager.html" title=" " alt="" coords="208,325,405,645"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="353,643,384,709,420,769,439,792,457,807,502,841,764,1080,759,1081,498,845,454,812,435,796,415,772,379,711,353,648"/>
+<area shape="rect" id="Node000006" href="$class_scene_registration_broker.html" title=" " alt="" coords="429,349,683,621"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="619,618,769,936,763,937,618,624"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="466,32,646,101"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="557,98,559,333,554,332,556,104"/>
+<area shape="rect" id="Node000008" href="$class_updatable_manager.html" title=" " alt="" coords="707,347,909,624"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="824,621,849,827,844,826,823,626"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="734,32,883,101"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="809,98,811,330,806,329,807,104"/>
+<area shape="rect" id="Node000010" href="$class_drawable_manager.html" title=" " alt="" coords="933,336,1131,635"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="1004,632,966,827,961,825,1001,637"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="960,32,1105,101"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1033,98,1035,320,1030,318,1031,104"/>
+<area shape="rect" id="Node000012" href="$class_alarmable_manager.html" title=" " alt="" coords="1155,323,1350,648"/>
+<area shape="poly" id="edge11_Node000004_Node000012" title=" " alt="" coords="1197,646,1145,772,1082,892,1014,1008,1010,1005,1077,890,1140,770,1194,650"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1162,21,1342,112"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="1253,109,1255,306,1250,305,1251,114"/>
+<area shape="rect" id="Node000014" href="$class_keyboard_event_manager.html" title=" " alt="" coords="1374,200,1608,771"/>
+<area shape="poly" id="edge13_Node000004_Node000014" title=" " alt="" coords="1376,751,1364,772,1283,870,1193,961,1102,1041,1018,1108,1015,1104,1099,1037,1189,957,1279,866,1359,769,1372,755"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1402,5,1580,128"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1492,125,1493,184,1488,182,1490,130"/>
+<area shape="rect" id="Node000016" href="$class_collision_manager.html" title=" " alt="" coords="1632,269,1829,701"/>
+<area shape="poly" id="edge15_Node000004_Node000016" title=" " alt="" coords="1667,699,1647,739,1622,772,1555,842,1481,905,1402,962,1320,1013,1238,1058,1159,1097,1020,1156,1017,1151,1157,1092,1235,1053,1317,1009,1399,958,1478,901,1552,838,1618,769,1643,736,1664,703"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="1617,32,1815,101"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="1718,99,1725,253,1720,251,1716,103"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="1839,16,2028,117"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="1911,115,1839,268,1835,265,1908,119"/>
+</map>

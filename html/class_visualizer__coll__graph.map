@@ -1,0 +1,14 @@
+<map id="Visualizer" name="Visualizer">
+<area shape="rect" id="Node000001" title=" " alt="" coords="9,1257,292,2041"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="291,1580,304,1593,312,1608,318,1649,315,1680,305,1704,300,1701,310,1679,313,1649,307,1610,299,1596,292,1586"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,1007,196,1108"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="105,1105,119,1240,113,1240,105,1111"/>
+<area shape="rect" id="Node000003" href="$class_visualizer_pool.html" title=" " alt="" coords="221,929,432,1185"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="289,1183,274,1242,269,1240,288,1188"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="232,772,420,857"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="327,855,329,913,324,912,326,860"/>
+<area shape="rect" id="Node000005" href="$class_collision_visualizer_command_b_sphere.html" title=" " alt="" coords="204,305,449,700"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="327,697,329,755,324,754,326,703"/>
+<area shape="rect" id="Node000006" href="$class_collision_visualizer_base_command.html" title=" " alt="" coords="205,5,448,256"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="326,268,329,306,324,305,326,273"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="CollisionTestPairCommand" name="CollisionTestPairCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="9,304,231,683"/>
+<area shape="rect" id="Node000002" href="$class_collision_test_command_base.html" title=" " alt="" coords="5,5,234,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,268,122,305,117,304,119,274"/>
+</map>

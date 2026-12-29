@@ -1,0 +1,14 @@
+<map id="Alarmable::RegistrationData" name="Alarmable::RegistrationData">
+<area shape="rect" id="Node000001" title=" " alt="" coords="165,5,350,128"/>
+<area shape="rect" id="Node000004" href="$class_alarmable.html" title=" " alt="" coords="148,200,366,819"/>
+<area shape="poly" id="edge4_Node000004_Node000001" title=" " alt="" coords="258,125,260,183,255,183,257,130"/>
+<area shape="rect" id="Node000002" href="$class_alarm_registration_command.html" title=" " alt="" coords="120,891,359,1269"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,913,96,868,78,819,30,646,13,572,4,502,5,434,16,363,40,285,79,199,92,176,109,156,152,121,149,126,113,160,97,179,83,201,45,287,21,364,10,434,10,502,18,571,35,644,83,818,100,865,123,912"/>
+<area shape="rect" id="Node000003" href="$class_command_base.html" title=" " alt="" coords="390,408,569,611"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="490,623,488,686,478,750,458,812,444,841,426,868,413,879,399,883,386,885,372,893,361,903,357,899,369,888,384,880,398,878,411,874,422,865,439,839,453,810,473,748,483,685,488,628"/>
+<area shape="rect" id="Node000005" href="$class_alarm_deregistration_command.html" title=" " alt="" coords="383,912,633,1248"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="487,623,502,913,497,912,484,627"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="249,816,249,874,244,873,247,821"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="367,788,381,818,418,897,412,896,376,820,366,793"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="577,911,603,835,627,750,646,659,657,565,659,469,648,375,638,329,623,285,603,242,579,202,559,177,536,156,483,122,424,99,368,83,365,79,425,94,485,117,540,152,563,173,583,198,608,240,628,283,643,328,654,374,665,469,663,565,651,660,632,752,608,837,582,914"/>
+</map>

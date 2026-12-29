@@ -1,0 +1,14 @@
+<map id="AlarmDeregistrationCommand" name="AlarmDeregistrationCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="95,257,345,593"/>
+<area shape="rect" id="Node000004" href="$struct_alarmable_1_1_registration_data.html" title=" " alt="" coords="160,665,346,788"/>
+<area shape="poly" id="edge7_Node000004_Node000001" title=" " alt="" coords="238,590,247,648,242,648,238,596"/>
+<area shape="rect" id="Node000002" href="$class_command_base.html" title=" " alt="" coords="212,5,390,208"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="271,225,265,258,260,257,272,220"/>
+<area shape="rect" id="Node000005" href="$class_alarm_registration_command.html" title=" " alt="" coords="152,1551,391,1929"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="346,220,360,257,379,339,385,424,385,1171,380,1269,368,1368,350,1464,329,1552,325,1550,345,1463,362,1368,375,1269,380,1171,380,424,374,340,354,258,347,225"/>
+<area shape="rect" id="Node000003" href="$class_alarmable.html" title=" " alt="" coords="5,860,223,1479"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="70,860,73,761,89,665,111,606,110,611,95,666,79,762,75,860"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="183,1476,199,1526,201,1535,196,1534,193,1527,182,1481"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="216,790,208,813,197,844,191,843,204,811,218,785"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="266,1551,252,806,257,804,271,1551"/>
+</map>

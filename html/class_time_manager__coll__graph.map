@@ -1,0 +1,6 @@
+<map id="TimeManager" name="TimeManager">
+<area shape="rect" id="Node000001" title=" " alt="" coords="12,547,193,1101"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="193,767,205,776,213,788,218,804,220,824,217,849,208,868,204,865,212,848,215,824,213,805,208,791,201,780,193,773"/>
+<area shape="rect" id="Node000002" href="$class_freeze_time.html" title=" " alt="" coords="5,5,200,475"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="103,472,105,530,100,530,103,477"/>
+</map>

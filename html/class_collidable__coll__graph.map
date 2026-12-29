@@ -1,0 +1,18 @@
+<map id="Collidable" name="Collidable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="108,1124,340,1711"/>
+<area shape="rect" id="Node000002" href="$class_collision_registration_command.html" title=" " alt="" coords="306,1783,562,2087"/>
+<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="340,1640,381,1734,392,1767,387,1766,376,1736,339,1646"/>
+<area shape="rect" id="Node000004" href="$class_collision_deregistration_command.html" title=" " alt="" coords="15,1783,282,2087"/>
+<area shape="poly" id="edge6_Node000004_Node000001" title=" " alt="" coords="132,1708,134,1759,134,1766,129,1765,129,1759,131,1713"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="305,1782,293,1760,281,1729,282,1724,298,1758,310,1783"/>
+<area shape="rect" id="Node000003" href="$class_command_base.html" title=" " alt="" coords="393,1316,572,1519"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="490,1531,492,1643,483,1759,479,1784,475,1781,478,1758,487,1643,488,1536"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="497,1531,497,1592,488,1653,467,1710,452,1737,432,1761,416,1773,399,1780,366,1779,332,1776,314,1778,295,1785,284,1792,281,1787,293,1780,313,1773,332,1770,367,1774,398,1774,413,1769,428,1757,447,1734,462,1708,483,1651,492,1591,495,1536"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="168,1782,178,1730,180,1725,173,1784"/>
+<area shape="rect" id="Node000005" href="$class_collision_volume_b_sphere.html" title=" " alt="" coords="120,583,327,1052"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="224,1049,226,1107,221,1107,223,1054"/>
+<area shape="rect" id="Node000006" href="$class_collision_volume.html" title=" " alt="" coords="5,83,212,456"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="151,468,177,583,172,583,151,473"/>
+<area shape="rect" id="Node000007" href="$class_align16.html" title=" " alt="" coords="237,5,440,533"/>
+<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="279,550,275,583,270,582,280,545"/>
+</map>

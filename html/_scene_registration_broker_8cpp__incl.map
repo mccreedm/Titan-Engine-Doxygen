@@ -1,0 +1,9 @@
+<map id="SceneRegistrationBroker.cpp" name="SceneRegistrationBroker.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="85,5,276,32"/>
+<area shape="rect" id="Node000002" href="$_scene_registration_broker_8h.html" title=" " alt="" coords="5,80,183,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,34,122,72,119,68,168,31"/>
+<area shape="rect" id="Node000004" href="$_command_base_8h.html" title=" " alt="" coords="206,80,328,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,30,244,70,238,70,195,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="75,155,113,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,105,97,140,91,138,92,109"/>
+</map>
